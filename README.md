@@ -29,7 +29,7 @@
 | Professor Layton and the New World of Steam — Bahasa Indonesia | Switch & Emulator | `v1.5` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/layton-steam-indo/releases) |
 | Oregairu Kan — Bahasa Indonesia | Switch & Emulator | `v1.3` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/oregairu-kan-indo/releases) |
 | Omega Ruby — Bahasa Indonesia + QoL / English QoL | 3DS & Emulator | `v1.4` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/omega-ruby-indo-qol/releases) |
-| Platinum Modern Edition | DS & Emulator | `beta` | 🟡 Beta | [Buka](https://github.com/patchpointmods/platinum-modern-edition/releases) |
+| Platinum Modern Edition | DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/platinum-modern-edition/releases) |
 
 ## Dalam pengerjaan
 
