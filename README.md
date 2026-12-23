@@ -68,6 +68,8 @@ Nggak wajib kok, main dan nikmati aja juga udah cukup.
 
 <p align="center">Scan atau klik QR-nya buat traktir kopi lewat Trakteer.</p>
 
+<p align="center"><b>Dukung komunitas modding dengan donasi, bukan dengan membelinya</b></p>
+
 ## Note
 
 - Mod gratis, yang beli berarti ketipu.
