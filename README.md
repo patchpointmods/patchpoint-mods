@@ -70,6 +70,8 @@ Nggak wajib kok, main dan nikmati aja juga udah cukup.
 
 <p align="center"><b>Dukung komunitas modding dengan donasi, bukan dengan membelinya</b></p>
 
+<p align="center">Biar semakin banyak mod berkualitas yang gratis (no paywall)</p>
+
 ## Note
 
 - Mod gratis, yang beli berarti ketipu.
