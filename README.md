@@ -72,20 +72,8 @@ Nggak wajib kok, main dan nikmati aja juga udah cukup.
 
 <p align="center">Biar semakin banyak mod berkualitas yang gratis (no paywall)</p>
 
-## Note
+## Disclaimer
 
-- Mod gratis, yang beli berarti ketipu.
-- Fan-made, nggak terafiliasi sama publisher atau developer aslinya.
-- Pakai copy game punyamu sendiri, tanpa ROM.
-
-<details>
-<summary>Ketentuan reuse</summary>
-
-- Mod gratis, yang beli berarti ketipu.
-- Pakai copy game sendiri, tanpa ROM.
-- Boleh modif buat dipakai sendiri.
-- Fan-made, nggak terafiliasi sama publisher atau developer aslinya.
-
-</details>
+Patchpoint fan-made, nggak terafiliasi sama publisher atau developer aslinya. Isinya file mod saja, tanpa ROM — pakai copy game sendiri ya. Mod gratis, yang beli berarti ketipu.
 
 — Patchpoint
