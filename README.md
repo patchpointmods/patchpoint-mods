@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/bahasa-Indonesia-7C1D2E" alt="Bahasa Indonesia">
   <img src="https://img.shields.io/badge/mod-gratis-0E7C7B" alt="Mod gratis">
-  <img src="https://img.shields.io/badge/tanpa-ROM-0E0E10" alt="Tanpa ROM">
   <a href="https://patchpoint.pages.dev/"><img src="https://img.shields.io/badge/Website-patchpoint.pages.dev-0E0E10" alt="Website Patchpoint"></a>
   <a href="https://trakteer.id/patchpoint"><img src="https://img.shields.io/badge/Trakteer-Traktir%20Kopi-7C1D2E" alt="Traktir Kopi"></a>
   <a href="https://www.facebook.com/share/1CXNeR8CGp/"><img src="https://img.shields.io/badge/Facebook-Fanpage-0E7C7B?logo=facebook&logoColor=white" alt="Fanpage Facebook"></a>
