@@ -25,6 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
+| Village in the Shade — Bahasa Indonesia | Switch & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/village-shade-indo/releases) |
 | Professor Layton and the New World of Steam — Bahasa Indonesia | Switch & Emulator | `v1.5` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/layton-steam-indo/releases) |
 | Oregairu Kan — Bahasa Indonesia | Switch & Emulator | `v1.3` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/oregairu-kan-indo/releases) |
 | Omega Ruby — Bahasa Indonesia + QoL / English QoL | 3DS & Emulator | `v1.4` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/omega-ruby-indo-qol/releases) |
@@ -34,14 +35,13 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
-| Village in the Shade — Bahasa Indonesia | Switch & Emulator | PROGRESS 60% |
+| Fire Emblem: Fortune's Weave — Bahasa Indonesia | Switch 2 | PROGRESS 70% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
 | Final Fantasy Resonance | Switch |
-| Fire Emblem: Fortune's Weave | Switch 2 |
 
 ## Cara pakai
 
