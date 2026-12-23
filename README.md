@@ -58,7 +58,7 @@
 
 ## Dukung Patchpoint
 
-Mod-nya gratis. Kalau kebantu dan lagi pengin bilang makasih, traktir kopi aja — nggak wajib kok.
+Mod-nya gratis. Kalau kebantu, traktir kopi aja sebagai bentuk dukungan agar semangat bikin dan merawat mods.
 
 <p align="center">
   <a href="https://trakteer.id/patchpoint"><img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Ftrakteer.id%2Fpatchpoint" width="220" alt="QR Trakteer Patchpoint"></a>
