@@ -25,7 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
-| Pokémon Ultra Sun — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/ultra-sun-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/ultra-sun) |
+| Pokémon Ultra Sun — Bahasa Indonesia + QoL / English QoL-only | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/ultra-sun-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/ultra-sun) · [Web EN QoL](https://patchpoint.pages.dev/mods/ultra-sun-qol) |
 | Village in the Shade — Bahasa Indonesia | Switch & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/village-shade-indo/releases) |
 | Professor Layton and the New World of Steam — Bahasa Indonesia | Switch & Emulator | `v1.5` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/layton-steam-indo/releases) |
 | Oregairu Kan — Bahasa Indonesia | Switch & Emulator | `v1.3` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/oregairu-kan-indo/releases) |
