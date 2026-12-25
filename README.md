@@ -76,6 +76,6 @@ Mod-nya gratis. Kalau kebantu, traktir kopi aja sebagai bentuk dukungan agar sem
 
 ## Disclaimer
 
-Patchpoint fan-made, nggak terafiliasi sama publisher atau developer aslinya. Isinya file mod saja, tanpa ROM — pakai copy game sendiri ya. Mod gratis, yang beli berarti ketipu. Boleh modif, asal cantumkan credit Patchpoint.
+Patchpoint fan-made, nggak terafiliasi sama publisher atau developer aslinya. Isinya file mod saja, tanpa ROM — pakai copy game sendiri ya. Mod gratis, yang beli berarti ketipu. Boleh modif, asal kasih credit Patchpoint.
 
 — Patchpoint
