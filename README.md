@@ -25,7 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
-| Amagami Ebikore+ — Bahasa Indonesia | PSP & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/amagami-ebikore-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/amagami-ebikore-plus) |
+| Amagami Ebikore+ Bahasa Indonesia PSP (mod pertama, PPSSPP) | PSP & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/amagami-ebikore-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/amagami-ebikore-plus) |
 | Pokémon Ultra Sun — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/ultra-sun-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/ultra-sun) · [English QoL](https://github.com/patchpointmods/ultra-sun-qol/releases/tag/v1.0) |
 | Village in the Shade — Bahasa Indonesia | Switch & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/village-shade-indo/releases) |
 | Professor Layton and the New World of Steam — Bahasa Indonesia | Switch & Emulator | `v1.5` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/layton-steam-indo/releases) |
