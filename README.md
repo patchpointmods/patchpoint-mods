@@ -1,4 +1,4 @@
-<p align="center"><img src="https://patchpoint.pages.dev/assets/logo.svg" width="120" alt="Patchpoint"></p>
+<p align="center"><img src="https://patchpoint.web.id/assets/logo.svg" width="120" alt="Patchpoint"></p>
 
 <h1 align="center">Patchpoint Mods</h1>
 
@@ -7,14 +7,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/bahasa-Indonesia-7C1D2E" alt="Bahasa Indonesia">
   <img src="https://img.shields.io/badge/mod-gratis-0E7C7B" alt="Mod gratis">
-  <a href="https://patchpoint.pages.dev/"><img src="https://img.shields.io/badge/Website-patchpoint.pages.dev-0E0E10" alt="Website Patchpoint"></a>
+  <a href="https://patchpoint.web.id/"><img src="https://img.shields.io/badge/Website-patchpoint.web.id-0E0E10" alt="Website Patchpoint"></a>
   <a href="https://trakteer.id/patchpoint"><img src="https://img.shields.io/badge/Trakteer-Traktir%20Kopi-7C1D2E" alt="Traktir Kopi"></a>
   <a href="https://www.facebook.com/share/1CXNeR8CGp/"><img src="https://img.shields.io/badge/Facebook-Fanpage-0E7C7B?logo=facebook&logoColor=white" alt="Fanpage Facebook"></a>
 </p>
 
 <p align="center">
-  <a href="https://patchpoint.pages.dev/">Website</a> ·
-  <a href="https://patchpoint.pages.dev/tutorial">Tutorial</a> ·
+  <a href="https://patchpoint.web.id/">Website</a> ·
+  <a href="https://patchpoint.web.id/tutorial">Tutorial</a> ·
   <a href="https://trakteer.id/patchpoint">Trakteer</a> ·
   <a href="https://www.facebook.com/share/1CXNeR8CGp/">Fanpage</a>
 </p>
@@ -25,8 +25,9 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
-| Amagami Ebikore+ Bahasa Indonesia PSP (mod pertama, PPSSPP) | PSP & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/amagami-ebikore-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/amagami-ebikore-plus) |
-| Pokémon Ultra Sun — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/ultra-sun-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.pages.dev/mods/ultra-sun) · [English QoL](https://github.com/patchpointmods/ultra-sun-qol/releases/tag/v1.0) |
+| Fire Emblem: Fortune's Weave — Bahasa Indonesia (RPG) | PC & Switch 2 | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/fire-emblem-fortunes-weave-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/fire-emblem-fortunes-weave) |
+| Amagami Ebikore+ Bahasa Indonesia PSP (mod pertama, PPSSPP) | PSP & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/amagami-ebikore-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/amagami-ebikore-plus) |
+| Pokémon Ultra Sun — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/ultra-sun-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/ultra-sun) · [English QoL](https://github.com/patchpointmods/ultra-sun-qol/releases/tag/v1.0) |
 | Village in the Shade — Bahasa Indonesia | Switch & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/village-shade-indo/releases) |
 | Professor Layton and the New World of Steam — Bahasa Indonesia | Switch & Emulator | `v1.5` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/layton-steam-indo/releases) |
 | Oregairu Kan — Bahasa Indonesia | Switch & Emulator | `v1.3` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/oregairu-kan-indo/releases) |
@@ -37,7 +38,6 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
-| Fire Emblem: Fortune's Weave — Bahasa Indonesia | Switch 2 | PROGRESS 90% |
 | New Love Plus+ — Bahasa Indonesia | 3DS | PROGRESS 60% |
 
 ## Upcoming
@@ -53,12 +53,12 @@
 > **Yang perlu disiapkan**
 >
 > - 📌 Cek versi/update yang wajib di halaman tiap mod. Versi lain nggak didukung.
-> - 💾 Backup save dulu sebelum pasang.
+> - 💾 Backup save dulu sebelum pasang (jika ada).
 > - 🎮 Isinya file mod saja, siapkan file game sendiri ya.
 
 - Pilih mod dari tabel di atas.
 - Buka halaman rilisnya, lalu download package yang sesuai platform kamu.
-- Ikuti cara pasang di halaman mod atau [Tutorial](https://patchpoint.pages.dev/tutorial).
+- Ikuti cara pasang di halaman mod atau [Tutorial](https://patchpoint.web.id/tutorial).
 
 ## Dukung Patchpoint
 
