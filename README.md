@@ -38,6 +38,7 @@
 | Game | Platform | Status |
 | --- | --- | --- |
 | Fire Emblem: Fortune's Weave — Bahasa Indonesia | Switch 2 | PROGRESS 70% |
+| New Love Plus+ — Bahasa Indonesia | 3DS | PROGRESS 60% |
 
 ## Upcoming
 
@@ -45,7 +46,6 @@
 | --- | --- |
 | Final Fantasy Resonance | Switch |
 | Pokopia | Switch 1 & Switch 2 |
-| New Love Plus+ — Bahasa Indonesia | 3DS |
 
 ## Cara pakai
 
