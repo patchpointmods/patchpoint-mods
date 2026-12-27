@@ -37,7 +37,7 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
-| Fire Emblem: Fortune's Weave — Bahasa Indonesia | Switch 2 | PROGRESS 70% |
+| Fire Emblem: Fortune's Weave — Bahasa Indonesia | Switch 2 | PROGRESS 90% |
 | New Love Plus+ — Bahasa Indonesia | 3DS | PROGRESS 60% |
 
 ## Upcoming
