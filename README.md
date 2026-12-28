@@ -38,6 +38,7 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
+| New Love Plus+ — Bahasa Indonesia | 3DS | PROGRESS 60% |
 | Pokopia — Bahasa Indonesia | Switch 1 & Switch 2 | PROGRESS 50% |
 
 ## Upcoming
