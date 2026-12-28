@@ -25,6 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
+| Pokémon Pokopia — Bahasa Indonesia | Switch 1 ounce2nx | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/pokemon-pokopia-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/pokemon-pokopia) |
 | Fire Emblem: Fortune's Weave — Bahasa Indonesia (RPG) | PC & Switch 2 | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/fire-emblem-fortunes-weave-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/fire-emblem-fortunes-weave) |
 | Amagami Ebikore+ Bahasa Indonesia PSP (mod pertama, PPSSPP) | PSP & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/amagami-ebikore-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/amagami-ebikore-plus) |
 | Pokémon Ultra Sun — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/ultra-sun-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/ultra-sun) · [English QoL](https://github.com/patchpointmods/ultra-sun-qol/releases/tag/v1.0) |
@@ -39,7 +40,6 @@
 | Game | Platform | Status |
 | --- | --- | --- |
 | New Love Plus+ — Bahasa Indonesia | 3DS | PROGRESS 60% |
-| Pokopia — Bahasa Indonesia | Switch 1 & Switch 2 | PROGRESS 50% |
 
 ## Upcoming
 
