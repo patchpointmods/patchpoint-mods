@@ -40,6 +40,7 @@
 | Game | Platform | Status |
 | --- | --- | --- |
 | New Love Plus+ — Bahasa Indonesia | 3DS | PROGRESS 60% |
+| Clannad — Bahasa Indonesia | PSP | PROGRESS 20% |
 
 ## Upcoming
 
@@ -48,6 +49,7 @@
 | Final Fantasy Resonance | Switch |
 | Danganronpa 2x2 — Bahasa Indonesia | Switch, Switch 2 & PC |
 | Fate/EXTRA Record — Bahasa Indonesia | Switch, Switch 2 & PC |
+| Corpse Party — Bahasa Indonesia | PSP |
 
 ## Cara pakai
 
