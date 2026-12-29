@@ -40,16 +40,17 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
+| Corpse Party — Bahasa Indonesia | PSP | PROGRESS 90% |
 | Clannad — Bahasa Indonesia | PSP | PROGRESS 20% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
+| Baka to Test — Bahasa Indonesia | PSP |
 | Final Fantasy Resonance | Switch |
 | Danganronpa 2x2 — Bahasa Indonesia | Switch, Switch 2 & PC |
 | Fate/EXTRA Record — Bahasa Indonesia | Switch, Switch 2 & PC |
-| Corpse Party — Bahasa Indonesia | PSP |
 
 ## Cara pakai
 
