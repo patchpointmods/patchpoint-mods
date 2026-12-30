@@ -25,6 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
+| Baka to Test Portable — Bahasa Indonesia (Adventure / Board Game) | PSP (PPSSPP) | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/baka-to-test-portable-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/baka-to-test-portable) |
 | New Love Plus+ — Bahasa Indonesia (Dating Sim / Visual Novel) | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/new-love-plus-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/new-love-plus-plus) |
 | Pokémon Pokopia — Bahasa Indonesia | Switch 1 ounce2nx | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/pokemon-pokopia-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/pokemon-pokopia) |
 | Fire Emblem: Fortune's Weave — Bahasa Indonesia (RPG) | PC & Switch 2 | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/fire-emblem-fortunes-weave-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/fire-emblem-fortunes-weave) |
@@ -40,7 +41,6 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
-| Baka to Test — Bahasa Indonesia | PSP | PROGRESS 80% |
 | Corpse Party — Bahasa Indonesia | PSP | PROGRESS 90% |
 | Clannad — Bahasa Indonesia | PSP | PROGRESS 80% |
 
