@@ -43,12 +43,12 @@
 | --- | --- | --- |
 | Corpse Party — Bahasa Indonesia | PSP | PROGRESS 90% |
 | Clannad — Bahasa Indonesia | PSP | PROGRESS 80% |
+| Pokémon X — Bahasa Indonesia | 3DS | PROGRESS 50% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
-| Pokémon X — Bahasa Indonesia | 3DS |
 | Final Fantasy Resonance | Switch |
 | Danganronpa 2x2 — Bahasa Indonesia | Switch, Switch 2 & PC |
 | Fate/EXTRA Record — Bahasa Indonesia | Switch, Switch 2 & PC |
