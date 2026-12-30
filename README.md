@@ -40,14 +40,14 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
+| Baka to Test — Bahasa Indonesia | PSP | PROGRESS 80% |
 | Corpse Party — Bahasa Indonesia | PSP | PROGRESS 90% |
-| Clannad — Bahasa Indonesia | PSP | PROGRESS 20% |
+| Clannad — Bahasa Indonesia | PSP | PROGRESS 80% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
-| Baka to Test — Bahasa Indonesia | PSP |
 | Pokémon X — Bahasa Indonesia | 3DS |
 | Final Fantasy Resonance | Switch |
 | Danganronpa 2x2 — Bahasa Indonesia | Switch, Switch 2 & PC |
