@@ -25,6 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
+| Pokémon X — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/pokemon-x-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/pokemon-x) |
 | Corpse Party — Bahasa Indonesia (Horror Adventure / Visual Novel) | PSP (PPSSPP) | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/corpse-party-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/corpse-party) |
 | Baka to Test Portable — Bahasa Indonesia (Adventure / Board Game) | PSP (PPSSPP) | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/baka-to-test-portable-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/baka-to-test-portable) |
 | New Love Plus+ — Bahasa Indonesia (Dating Sim / Visual Novel) | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/new-love-plus-plus-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/new-love-plus-plus) |
@@ -43,14 +44,14 @@
 | Game | Platform | Status |
 | --- | --- | --- |
 | Clannad — Bahasa Indonesia | PSP | PROGRESS 80% |
-| Pokémon X — Bahasa Indonesia | 3DS | PROGRESS 50% |
+| Oreimo Disc 1 — Bahasa Indonesia | PSP | PROGRESS 30% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
 | Kamen Rider: Super Climax Heroes — Bahasa Indonesia | PSP |
-| Oreimo — Bahasa Indonesia | PSP |
+| Danganronpa — Bahasa Indonesia | PSP |
 | Final Fantasy Resonance | Switch |
 | Danganronpa 2x2 — Bahasa Indonesia | Switch, Switch 2 & PC |
 | Fate/EXTRA Record — Bahasa Indonesia | Switch, Switch 2 & PC |
