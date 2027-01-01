@@ -25,7 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
-| Clannad Disc 1 — Bahasa Indonesia (Visual Novel) | PSP (PPSSPP) | `v0.44` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/clannad-disc1-indo/releases/tag/v0.44) · [Web](https://patchpoint.web.id/mods/clannad-disc-1) |
+| Clannad Disc 1+2 — Bahasa Indonesia (Visual Novel, semua rute + After Story, satu ISO, atau pisah Disc 2 saja) | PSP (PPSSPP HP) | `v1.0.1` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/clannad-disc1-indo/releases/tag/v1.0.1) · [Web](https://patchpoint.web.id/mods/clannad-disc-1) |
 | Pokémon X — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/pokemon-x-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/pokemon-x) |
 | Corpse Party — Bahasa Indonesia (Horror Adventure / Visual Novel) | PSP (PPSSPP) | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/corpse-party-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/corpse-party) |
 | Baka to Test Portable — Bahasa Indonesia (Adventure / Board Game) | PSP (PPSSPP) | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/baka-to-test-portable-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/baka-to-test-portable) |
