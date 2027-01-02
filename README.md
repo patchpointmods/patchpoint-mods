@@ -25,6 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
+| Oreimo Disc 1 — Bahasa Indonesia (Visual Novel) | PSP (PPSSPP / PSP HEN) | `v1` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/oreimo-disc1-indo/releases/tag/v1) · [Web](https://patchpoint.web.id/mods/oreimo-disc-1) |
 | Kamen Rider: Super Climax Heroes — Bahasa Indonesia (Fighting) | PSP (PPSSPP) | `v1.1b` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/kamen-rider-super-climax-heroes-indo/releases/tag/v1.1b) · [Web](https://patchpoint.web.id/mods/kamen-rider-super-climax-heroes) |
 | Clannad Disc 1+2 — Bahasa Indonesia (Visual Novel, semua rute + After Story, satu ISO, atau pisah Disc 2 saja) | PSP (PPSSPP HP) | `v1.0.1` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/clannad-disc1-indo/releases/tag/v1.0.1) · [Web](https://patchpoint.web.id/mods/clannad-disc-1) |
 | Pokémon X — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/pokemon-x-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/pokemon-x) |
@@ -46,15 +47,15 @@
 | Game | Platform | Status |
 | --- | --- | --- |
 | Danganronpa — Bahasa Indonesia | PSP | PROGRESS 70% |
-| Oreimo Disc 1 — Bahasa Indonesia | PSP | PROGRESS 30% |
+| Steins;Gate — Bahasa Indonesia | PSP | PROGRESS 55% |
+| Corpse Party: Book of Shadows — Bahasa Indonesia | PSP | PROGRESS 30% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
 | Dai Gyakuten Saiban — Bahasa Indonesia | 3DS |
-| Steins;Gate — Bahasa Indonesia | PSP |
-| Corpse Party: Book of Shadows — Bahasa Indonesia | PSP |
+| Photokano — Bahasa Indonesia | PSP |
 | Fate/EXTRA Record — Bahasa Indonesia (Belum rilis) | Switch, Switch 2 & PC |
 | Danganronpa 2x2 — Bahasa Indonesia (Belum rilis) | Switch, Switch 2 & PC |
 
