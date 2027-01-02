@@ -25,7 +25,7 @@
 
 | Game | Platform | Versi | Status | Link |
 | --- | --- | --- | --- | --- |
-| Kamen Rider: Super Climax Heroes — Bahasa Indonesia (Fighting) | PSP (PPSSPP) | `v1` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/kamen-rider-super-climax-heroes-indo/releases/tag/v1) · [Web](https://patchpoint.web.id/mods/kamen-rider-super-climax-heroes) |
+| Kamen Rider: Super Climax Heroes — Bahasa Indonesia (Fighting) | PSP (PPSSPP) | `v1.1b` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/kamen-rider-super-climax-heroes-indo/releases/tag/v1.1b) · [Web](https://patchpoint.web.id/mods/kamen-rider-super-climax-heroes) |
 | Clannad Disc 1+2 — Bahasa Indonesia (Visual Novel, semua rute + After Story, satu ISO, atau pisah Disc 2 saja) | PSP (PPSSPP HP) | `v1.0.1` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/clannad-disc1-indo/releases/tag/v1.0.1) · [Web](https://patchpoint.web.id/mods/clannad-disc-1) |
 | Pokémon X — Bahasa Indonesia + QoL | 3DS & Emulator | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/pokemon-x-indo-qol/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/pokemon-x) |
 | Corpse Party — Bahasa Indonesia (Horror Adventure / Visual Novel) | PSP (PPSSPP) | `v1.0` | 🟢 Rilis | [Buka](https://github.com/patchpointmods/corpse-party-indo/releases/tag/v1.0) · [Web](https://patchpoint.web.id/mods/corpse-party) |
