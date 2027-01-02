@@ -45,16 +45,18 @@
 
 | Game | Platform | Status |
 | --- | --- | --- |
+| Danganronpa — Bahasa Indonesia | PSP | PROGRESS 70% |
 | Oreimo Disc 1 — Bahasa Indonesia | PSP | PROGRESS 30% |
 
 ## Upcoming
 
 | Game | Platform |
 | --- | --- |
-| Danganronpa — Bahasa Indonesia | PSP |
-| Final Fantasy Resonance | Switch |
-| Danganronpa 2x2 — Bahasa Indonesia | Switch, Switch 2 & PC |
-| Fate/EXTRA Record — Bahasa Indonesia | Switch, Switch 2 & PC |
+| Dai Gyakuten Saiban — Bahasa Indonesia | 3DS |
+| Steins;Gate — Bahasa Indonesia | PSP |
+| Corpse Party: Book of Shadows — Bahasa Indonesia | PSP |
+| Fate/EXTRA Record — Bahasa Indonesia (Belum rilis) | Switch, Switch 2 & PC |
+| Danganronpa 2x2 — Bahasa Indonesia (Belum rilis) | Switch, Switch 2 & PC |
 
 ## Cara pakai
 
